@@ -1,0 +1,10 @@
+streamlit
+pandas
+requests
+beautifulsoup4
+openpyxl
+python-docx
+pypdf
+playwright
+playwright-stealth
+pyvirtualdisplay
